@@ -1,15 +1,12 @@
-#include <iomanip>
 #include <iostream>
+using namespace std;
 
 int main() {
-    int rollNumber{};
-    double targetScore{};
+    int roll_number;
+    double target_score;
 
-    if (!(std::cin >> rollNumber >> targetScore)) {
-        return 1;
-    }
+    cin >> roll_number >> target_score;
+    cout << "Roll Number: " << roll_number << " | Target Score: " << target_score << "%\n";
 
-    std::cout << "Roll Number: " << rollNumber << " | Target Score: "
-              << std::fixed << std::setprecision(1) << targetScore << "%\n";
     return 0;
 }
