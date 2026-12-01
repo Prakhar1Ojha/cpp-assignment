@@ -1,40 +1,52 @@
-# C++ Basics Lab
+# C++ Basics Lab Assignment
 
-## Compiler and Git
+## Project overview and objectives
+
+This first-year C++ lab practices console input/output, numeric formatting,
+arithmetic, type conversion, swapping, conditional statements, `switch`,
+loops, and base-10 digit processing. Each exercise is a standalone C++17
+program.
+
+## Compiler and Git versions
 
 Verified on macOS with:
 
-- `g++ --version`: Apple clang version 21.0.0 (the `g++` command provided by
+- `g++ --version`: Apple clang version 21.0.0 (the `g++` command supplied by
   the Xcode Command Line Tools)
 - `git --version`: git version 2.50.1
 
-Compile each program from this directory with:
+## Programs and sample data
+
+| Source file | Description | Sample input |
+| --- | --- | --- |
+| `01_hello_profile.cpp` | Reads a roll number and target score; prints a formatted summary. | `1042 92.5` |
+| `02_rectangle_and_swap.cpp` | Calculates rectangle area, perimeter, and diagonal, then swaps the dimensions. | `3 4` |
+| `03_even_odd_and_sign.cpp` | Reports an integer's sign and parity. | `-7` |
+| `04_simple_calculator.cpp` | Performs `+`, `-`, `*`, or `/`; reports division by zero. | `18 4 /` |
+| `05_sum_and_digits.cpp` | Sums `1..n`, counts digits, and sums the digits. | `5` |
+
+## Compile and run
+
+Compile each program from this directory with the required warning and language
+flags. For example:
 
 ```sh
 g++ -Wall -Wextra -std=c++17 01_hello_profile.cpp -o hello_profile
+echo "1042 92.5" | ./hello_profile
 ```
 
-Replace the source and output names to build another program. Run the resulting
-executable with the required input.
-
-## Programs
-
-1. `01_hello_profile.cpp` reads and formats a student's roll number and target
-   score.
-2. `02_rectangle_and_swap.cpp` calculates rectangle area, perimeter, and
-   diagonal, then swaps the input values.
-3. `03_even_odd_and_sign.cpp` reports an integer's sign and parity.
-4. `04_simple_calculator.cpp` performs addition, subtraction, multiplication,
-   or division and checks for division by zero.
-5. `05_sum_and_digits.cpp` computes the sum from 1 through `n`, plus the digit
-   count and digit sum.
-
-## Git workflow
-
-The source files and README are kept in this repository. To publish it, create
-an empty remote repository, add its URL, and push the `main` branch:
+For another program, substitute its source filename and choose an output name:
 
 ```sh
-git remote add origin <YOUR_REPOSITORY_URL>
-git push -u origin main
+g++ -Wall -Wextra -std=c++17 02_rectangle_and_swap.cpp -o rectangle
+echo "3 4" | ./rectangle
 ```
+
+Repeat for the remaining files. Edge cases checked include zero in the
+sign/parity and digit programs, calculator division by zero, and `n = 1000000000`
+for the 64-bit sum.
+
+## GitHub repository
+
+The assignment is published at
+[github.com/Prakhar1Ojha/cpp-basics-lab](https://github.com/Prakhar1Ojha/cpp-basics-lab).
