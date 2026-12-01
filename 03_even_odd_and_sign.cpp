@@ -1,15 +1,22 @@
 #include <iostream>
+using namespace std;
 
 int main() {
-    int n{};
+    int n;
+    cin >> n;
 
-    if (!(std::cin >> n)) {
-        return 1;
+    string sign;
+    if (n > 0) {
+        sign = "Positive";
+    } else if (n < 0) {
+        sign = "Negative";
+    } else {
+        sign = "Zero";
     }
 
-    const char* sign = n > 0 ? "Positive" : (n < 0 ? "Negative" : "Zero");
-    const char* parity = n % 2 == 0 ? "Even" : "Odd";
+    string parity = (n % 2 == 0) ? "Even" : "Odd";
 
-    std::cout << "Sign: " << sign << " | Parity: " << parity << '\n';
+    cout << "Sign: " << sign << " | Parity: " << parity << '\n';
+
     return 0;
 }
