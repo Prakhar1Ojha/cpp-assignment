@@ -1,25 +1,23 @@
-#include <cmath>
 #include <iostream>
+#include <cmath>
+using namespace std;
 
 int main() {
-    int a{};
-    int b{};
+    int a, b;
+    cin >> a >> b;
 
-    if (!(std::cin >> a >> b)) {
-        return 1;
-    }
+    int area = a * b;
+    int perimeter = 2 * (a + b);
+    double diagonal = sqrt((double)a * a + (double)b * b);
 
-    const long long area = static_cast<long long>(a) * b;
-    const long long perimeter = 2LL * (static_cast<long long>(a) + b);
-    const double diagonal = std::hypot(static_cast<double>(a),
-                                       static_cast<double>(b));
+    cout << "Area: " << area << " | Perimeter: " << perimeter << '\n';
+    cout << "Diagonal: " << diagonal << '\n';
 
-    std::cout << "Area: " << area << " | Perimeter: " << perimeter << '\n';
-    std::cout << "Diagonal: " << diagonal << '\n';
-
-    const int temporary = a;
+    int temp = a;
     a = b;
-    b = temporary;
-    std::cout << "After Swap: a = " << a << ", b = " << b << '\n';
+    b = temp;
+
+    cout << "After Swap: a = " << a << ", b = " << b << '\n';
+
     return 0;
 }
